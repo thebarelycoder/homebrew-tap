@@ -1,9 +1,9 @@
 # Kabba's Homebrew Tap
 
-```sh
-brew install --cask kabba/tap/all-the-ports
-```
+Nothing here right now.
 
-| Cask | Description |
-|---|---|
-| [`all-the-ports`](https://github.com/Kabba/all-the-ports) | Menu-bar tool to view listening TCP ports and kill their processes |
+`all-the-ports` has moved to the [elva-labs tap](https://github.com/elva-labs/homebrew-elva):
+
+```sh
+brew install --cask elva-labs/elva/all-the-ports
+```
