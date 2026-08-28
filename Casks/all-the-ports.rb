@@ -16,7 +16,5 @@ cask "all-the-ports" do
 
   app "all the ports.app"
 
-  zap trash: [
-    "~/Library/Preferences/com.kabba.all-the-ports.plist",
-  ]
+  zap trash: "~/Library/Preferences/com.kabba.all-the-ports.plist"
 end
