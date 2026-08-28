@@ -1,6 +1,6 @@
 cask "all-the-ports" do
-  version "1.0.0"
-  sha256 "dac08eeb1b2772495884456298247f4a92dcb70fd5401b53f438942ccf772034"
+  version "1.0.1"
+  sha256 "d28c7ca9549f1a55e3dc8daad883829a3c6565aaf960854d6aeb5889d7044bd2"
 
   url "https://github.com/Kabba/all-the-ports/releases/download/v#{version}/all-the-ports-#{version}.zip"
   name "all the ports"
