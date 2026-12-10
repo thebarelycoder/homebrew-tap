@@ -1,11 +1,11 @@
-# Kabba's Homebrew Tap
+# The Barely Coder's Homebrew Tap
 
 ## Gung
 
 A desktop blob that dances to whatever is playing. Apple silicon, macOS 14.2 or later.
 
 ```sh
-brew install --cask kabba/tap/gung
+brew install --cask thebarelycoder/tap/gung
 ```
 
 ## Moved

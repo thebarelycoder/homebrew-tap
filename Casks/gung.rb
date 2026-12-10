@@ -2,10 +2,10 @@ cask "gung" do
   version "0.1.0"
   sha256 "1a4c4976bf68f68fb82c1dbc1897fa2e3a031abd7537b8bac51add72afc05d7c"
 
-  url "https://github.com/Kabba/homebrew-tap/releases/download/gung-v#{version}/Gung-#{version}.zip"
+  url "https://github.com/thebarelycoder/homebrew-tap/releases/download/gung-v#{version}/Gung-#{version}.zip"
   name "Gung"
   desc "Desktop blob that dances to whatever is playing"
-  homepage "https://github.com/Kabba/homebrew-tap"
+  homepage "https://github.com/thebarelycoder/homebrew-tap"
 
   livecheck do
     url :url
