@@ -1,6 +1,14 @@
 # Kabba's Homebrew Tap
 
-Nothing here right now.
+## Gung
+
+A desktop blob that dances to whatever is playing. Apple silicon, macOS 14.2 or later.
+
+```sh
+brew install --cask kabba/tap/gung
+```
+
+## Moved
 
 `all-the-ports` has moved to the [elva-labs tap](https://github.com/elva-labs/homebrew-elva):
 
